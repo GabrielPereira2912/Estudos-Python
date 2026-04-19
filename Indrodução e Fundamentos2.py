@@ -1,0 +1,5 @@
+nome = str(input('Qual seu nome?'))
+ano_de_nascimento = int(input('Qual seu ano de nascimento?'))
+ano_atual = int(input('Qual o ano atual?'))
+peso = float(input('Qual seu peso?'))
+print(f'OLá {nome}! Você nasceu em {ano_de_nascimento}, tem {ano_atual - ano_de_nascimento} anos e pesa {peso} kilos')
